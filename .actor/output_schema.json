@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "LeadLens Company Enrichment Output",
+  "description": "Structured B2B enrichment dataset containing company metadata, detected technologies, email provider & DNS security, key pages, social URLs, and generic role emails.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Enriched Domains Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "name": "leadlens-company-enrichment",
+  "title": "LeadLens — B2B Company & Domain Enrichment (Tech Stack + Email Infra)",
+  "description": "Deterministic B2B company & domain enrichment: detect 40+ technologies, email provider (Google Workspace / Microsoft 365 / Proton), SPF/DMARC, key pages, socials, and public role emails — zero third-party LLM calls.",
+  "version": "1.0",
+  "categories": ["LEAD_GENERATION", "AUTOMATION", "DEVELOPER_TOOLS"],
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Enriched B2B Companies",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["domain", "company_name", "email_provider", "tech_stack_count", "is_hiring", "uses_stripe", "has_pricing_page", "public_emails"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "domain": { "label": "Domain", "format": "text" },
+              "company_name": { "label": "Company", "format": "text" },
+              "email_provider": { "label": "Email Provider", "format": "text" },
+              "tech_stack_count": { "label": "Tech Count", "format": "number" },
+              "is_hiring": { "label": "Hiring", "format": "boolean" },
+              "uses_stripe": { "label": "Stripe", "format": "boolean" },
+              "has_pricing_page": { "label": "Pricing Page", "format": "boolean" },
+              "public_emails": { "label": "Role Emails", "format": "array" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

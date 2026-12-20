@@ -1,0 +1,23 @@
+{
+  "title": "LeadLens Company & Domain Enrichment Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Domains or URLs",
+      "type": "array",
+      "description": "List of company domains or URLs to enrich (up to 100 per run, e.g. stripe.com, linear.app, posthog.com).",
+      "editor": "stringList",
+      "prefill": ["stripe.com", "linear.app"],
+      "maxItems": 100
+    },
+    "apiKey": {
+      "title": "LeadLens API Key (optional)",
+      "type": "string",
+      "description": "Optional LeadLens API key (Starter €39/mo, Pro €99/mo, Agency €249/mo). Leave empty to auto-mint a free key (25 domains/mo, no signup).",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": ["domains"]
+}
