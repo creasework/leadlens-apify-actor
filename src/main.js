@@ -1,8 +1,8 @@
 import { Actor, log } from 'apify';
 
 const BASE_URL = 'https://leadlens.creasework.com';
-const UPGRADE_STARTER = `${BASE_URL}/buy/instant?pack=starter_monthly&ref=apify`;
-const UPGRADE_PRO = `${BASE_URL}/buy/instant?pack=pro_monthly&ref=apify`;
+const UPGRADE_STARTER = `${BASE_URL}/pricing?ref=apify`;
+const UPGRADE_PRO = `${BASE_URL}/pricing?ref=apify`;
 
 async function mintFreeKey() {
   const res = await fetch(`${BASE_URL}/v1/keys/free`, {

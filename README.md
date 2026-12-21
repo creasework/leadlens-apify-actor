@@ -32,8 +32,10 @@ Leave `apiKey` empty to auto-mint a **free key (25 domains/mo, no signup)**, or 
 | **Pro** *(Most Popular)* | **€99/mo** | €990/yr | **10,000 domains** + Batch API & CSV export |
 | **Agency** | **€249/mo** | €2,490/yr | **50,000 domains** + Batch API & CSV export |
 
-- **Start Pro instantly (`€99/mo`):** https://leadlens.creasework.com/buy/instant?pack=pro_monthly&ref=apify
-- **Start Starter instantly (`€39/mo`):** https://leadlens.creasework.com/buy/instant?pack=starter_monthly&ref=apify
+- **Pro (`€99/mo`):** https://leadlens.creasework.com/pricing?ref=apify
+- **Starter (`€39/mo`):** https://leadlens.creasework.com/pricing?ref=apify
 - **Compare plans & live 5-second demo:** https://leadlens.creasework.com/pricing
 - **CLI:** [`creasework/leadlens-cli`](https://github.com/creasework/leadlens-cli) · **MCP Server:** https://leadlens.creasework.com/mcp-server
 - **Support:** `hello@creasework.com`
+
+> **Founding Member rate:** 20% off first 3 months auto-applied at checkout via `FOUNDING20`.
